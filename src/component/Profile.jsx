@@ -3,8 +3,8 @@
 import { useLocation } from "react-router-dom";
 
 function Profile() {
-    const location=useLocation();
-    const data=location.state;
+  const location = useLocation();
+  const data = location.state;
   return (
     <>
       <div className="min-h-screen flex items-center justify-center bg-gray-80">
@@ -19,10 +19,15 @@ function Profile() {
               className="w-[80px] h-[80px] rounded-[200px]"
             />
             <div className="mt-3">
-                <p className="font-bold">{data.name}</p>
-            <p>{data.email}</p>
+              <p className="font-bold">{data.name}</p>
+              <p>{data.email}</p>
             </div>
           </div>
+          <p className="p-3 text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia
+            tenetur consequuntur quis doloremque quaerat consectetur iusto,
+           <hr className="border-dashed"/>
+          </p>
         </div>
       </div>
     </>
